@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Frozen YouTube Sidebar",
+  "version": "1.0.0",
+  "description": "Keeps the same sidebar videos when you go back to a YouTube video.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "frozen-youtube-sidebar@local.addon",
+      "strict_min_version": "147.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["freeze.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}

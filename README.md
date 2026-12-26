@@ -1,5 +1,7 @@
 # Frozen YouTube Sidebar
 
+![A video page with a frozen sidebar](frozen-yt-sidebar-tn.jpg)
+
 Firefox extension: when you go Back to a YouTube video, the sidebar shows the same videos as before. Forward and ordinary clicks get YouTube's fresh list.
 Lists are kept in memory per tab, so reloading the page or closing the tab clears them. Needs Firefox 147+.
 
